@@ -1,0 +1,60 @@
+{
+  "name": "dsh-reasoning-guard",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Keeps a main-session agent moving: detects repeated or stalled reasoning, cuts a repeating call mid-stream, nudges the model back to the task, and only wraps up when progress still fails.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zbo17/dsh-reasoning-guard.git"
+  },
+  "homepage": "https://github.com/zbo17/dsh-reasoning-guard#readme",
+  "bugs": {
+    "url": "https://github.com/zbo17/dsh-reasoning-guard/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "tools",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "icon.svg",
+    "LICENSE",
+    "LICENSE-LOOP-GUARD"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning-guard",
+    "loop-guard"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-llm": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "analyze": "node tools/analyze-session.mjs",
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

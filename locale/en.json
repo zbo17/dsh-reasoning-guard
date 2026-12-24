@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning guard",
+    "description": "Reduces thinking idle time in main sessions: detects repeated reasoning cycles, reshuffled phrase pools, and consecutive calls without progress. A repeating call is cut mid-stream and the model is steered back to the next task step; stalls get a nudge; only repeated failures or the step budget end the turn with a wrap-up. Semantic hesitation triggers are off by default (can be enabled as nudges). Automatic messages follow the host language and are configurable; reasoning text is never logged; subagent and side sessions are skipped."
+  }
+}
