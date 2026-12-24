@@ -1,4 +1,0 @@
-- insert:
-    - id: reasoning-guard
-      name: 'dsh-reasoning-guard'
-      config: {}
